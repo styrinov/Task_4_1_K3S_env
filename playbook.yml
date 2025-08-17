@@ -1,0 +1,7 @@
+---
+- name: Deploy 2048.yml to EC2 instance
+  hosts: name_cluster_ec2_k3s
+  become: true
+  roles:
+    - copy_2048
+

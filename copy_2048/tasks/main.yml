@@ -1,0 +1,9 @@
+#SPDX-License-Identifier: MIT-0
+---
+- name: Copy 2048.yml file to EC2 instance
+  copy:
+    src: 2048.yml
+    dest: /home/ubuntu/2048.yml
+    owner: ubuntu
+    group: ubuntu
+    mode: '0644'
